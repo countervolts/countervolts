@@ -14,7 +14,7 @@
 
 **[m4r](https://github.com/countervolts/m4r)** · first ever Apple MetalFX upscaling, frame generation and denoiser on AMD RDNA2/3/4 · Windows and Linux
 
-**[x4r](https://github.com/countervolts/x4r)** · first ever Intel XeSS (SR) (XMX) translated to run on AMD RDNA3/4 · Windoes and Linux
+**[x4r](https://github.com/countervolts/x4r)** · first ever Intel XeSS (SR) (XMX) translated to run on AMD RDNA3/4 · Windows and Linux
 
 **[anf4r](https://github.com/countervolts/anf4r)** · probably first Qualcomm Adreno Neural Fusion (SR + frame generation) running on AMD RDNA2/3/4 · Windows and Linux
 
